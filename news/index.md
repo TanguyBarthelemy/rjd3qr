@@ -268,15 +268,18 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 #### Added
 
-- `update_workspace()` to update a workspace without exporting the
-  results.
+- [`update_workspace()`](https://aqlt.github.io/rjwsacruncher/reference/update_workspace.html)
+  to update a workspace without exporting the results.
 - additionnal functions to extract a quality report from the JDemetra+
   diagnostics matrix, as well as to use and export said quality reports.
 
 #### Changed
 
-- addition of the parameter `log_file` to the functions `cruncher()` and
-  `cruncher_and_param()` to export the cruncher log if required.
+- addition of the parameter `log_file` to the functions
+  [`cruncher()`](https://aqlt.github.io/rjwsacruncher/reference/cruncher.html)
+  and
+  [`cruncher_and_param()`](https://aqlt.github.io/rjwsacruncher/reference/cruncher_and_param.html)
+  to export the cruncher log if required.
 - update of the options `default_matrix_item` and
   `default_tsmatrix_series`, in accordance with the parameters of
   version 2.2.0 of JDemetra+.

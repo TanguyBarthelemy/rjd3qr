@@ -57,7 +57,7 @@ Les sorties nécessaires sont la matrice de diagnostics demetra_m
 et t (généralement lues depuis les fichiers CSV des séries).
 
 Tous ces fichiers peuvent être générés en lançant le cruncher (fonctions
-`cruncher_and_param`).
+[`cruncher_and_param`](https://aqlt.github.io/rjwsacruncher/reference/cruncher_and_param.html)).
 
 Pour plus d'informations sur la génération des sorties, voir la vignette
 : `browseVignettes(package = "rjd3qr")`
